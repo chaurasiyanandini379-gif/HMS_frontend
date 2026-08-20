@@ -59,6 +59,8 @@ import AdminRBACPage from '@pages/Admin/RBAC/Index';
 import AdminBranchesPage from '@pages/Admin/Branches/Index';
 import AdminSubscriptionPage from '@pages/Admin/Subscription/Index';
 import AdminSettingsPage from '@pages/Admin/Settings/Index';
+import AdminStatePage from '@pages/Admin/State/Index';
+import AdminCityPage from '@pages/Admin/City/Index';
 
 /* 8. Staff & Housekeeping Domain */
 import StaffAttendencePage from '@pages/Staff/Attendence/Index';
@@ -245,6 +247,14 @@ export const router = createBrowserRouter([
       {
         path: 'admin/settings',
         element: <AdminSettingsPage />,
+      },
+      {
+        path: 'admin/state',
+        element: <AdminStatePage />,
+      },
+      {
+        path: 'admin/city',
+        element: <AdminCityPage />,
       },
 
       /* Staff & Housekeeping Routes */
